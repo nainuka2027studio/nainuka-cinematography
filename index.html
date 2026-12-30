@@ -1,199 +1,234 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nainuka Cinematography</title>
 
-    <title>Nainuka Cinematography</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+body {
+    background: #100c08;
+    color: #fff;
+    font-family: Georgia, serif;
+}
 
-        body {
-            background-color: #f5eee6;
-            color: #2b2118;
-            font-family: Arial, sans-serif;
-        }
+header {
+    background: #171008;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 1px solid #b99343;
+}
 
-        header {
-            text-align: center;
-            padding: 35px 15px;
-        }
+.logo {
+    color: #e6bd66;
+    font-size: 30px;
+    font-style: italic;
+}
 
-        header h1 {
-            font-family: Georgia, serif;
-            font-size: 38px;
-            font-weight: bold;
-            letter-spacing: 4px;
-            background: linear-gradient(
-        90deg,
-        #8b5e3c,
-        #d4a64a,
-        #b76e79
-        );
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
 
-        header p {
-            margin-top: 12px;
-        }
+nav a:hover {
+    color: #e6bd66;
+}
 
-        nav {
-            background-color: #2b2118;
-            padding: 18px;
-            text-align: center;
-        }
+.btn {
+    display: inline-block;
+    background: #e6bd66;
+    color: #170f08;
+    padding: 13px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 15px;
-            font-size: 16px;
-            font-weight: bold;
-        }
+.hero {
+    min-height: 490px;
+    padding: 90px 7%;
+    background:
+    linear-gradient(90deg, rgba(0,0,0,.85), rgba(0,0,0,.2)),
+    url("image/photo1.jpeg") center/cover;
+    display: flex;
+    align-items: center;
+}
 
-        nav a:hover {
-            color: #d9a77c;
-        }
+.hero h1 {
+    color: #f3d18a;
+    font-size: clamp(42px, 7vw, 75px);
+    font-style: italic;
+}
 
-        .hero {
-            text-align: center;
-            padding: 100px 20px;
-            background: linear-gradient(#0007, #0007),
-            url("https://images.unsplash.com/photo-1516035069371-29a1b244cc32");
-            background-size: cover;
-            background-position: center;
-            color: white;
-        }
+.hero p {
+    font-size: 20px;
+    margin: 20px 0 30px;
+}
 
-        .hero h2 {
-            font-size: 38px;
-            margin-bottom: 20px;
-        }
+section {
+    padding: 55px 7%;
+    text-align: center;
+}
 
-        section {
-            padding: 55px 20px;
-            text-align: center;
-        }
+h2 {
+    color: #e6bd66;
+    font-size: 32px;
+    font-style: italic;
+    margin-bottom: 25px;
+}
 
-        section h2 {
-            margin-bottom: 20px;
-        }
+.about {
+    line-height: 1.9;
+    max-width: 750px;
+    margin: auto;
+}
 
-        .services {
-            display: flex;
-            justify-content: center;
-            gap: 20px;
-            flex-wrap: wrap;
-        }
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 15px;
+}
 
-        .service {
-            background-color: white;
-            padding: 25px;
-            width: 220px;
-            border-radius: 10px;
-        }
+.gallery img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border: 1px solid #b99343;
+    border-radius: 10px;
+}
 
-        footer {
-            background-color: #2b2118;
-            color: white;
-            text-align: center;
-            padding: 25px;
-        }
-        .portfolio {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 20px;
-            padding: 25px;
-        }
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 18px;
+}
 
-        .portfolio img {
-            width: 280px;
-            height: 350px;
-            object-fit: cover;
-            border-radius: 12px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-        }
-    </style>
+.service {
+    border: 1px solid #b99343;
+    padding: 25px 10px;
+    border-radius: 10px;
+    color: #f3d18a;
+}
+
+.contact {
+    background: #21170e;
+    line-height: 2.2;
+}
+
+.contact a {
+    color: #f3d18a;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    color: #e6bd66;
+    border-top: 1px solid #b99343;
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <h1>NAINUKA CINEMATOGRAPHY</h1>
-        <p>Capturing Your Beautiful Moments</p>
-    </header>
+<header>
+    <div class="logo">Nainuka ♡</div>
 
     <nav>
         <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
+        <a href="#about">About Us</a>
         <a href="#portfolio">Portfolio</a>
-        <a href="#contact">Contact</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact Us</a>
     </nav>
 
-    <div class="hero" id="home">
-        <h2>Your Moments, Our Memories</h2>
-        <p>Professional Photography & Cinematography</p>
+    <a class="btn" href="#contact">Book Now</a>
+</header>
+
+<div class="hero" id="home">
+    <div>
+        <h1>Nainuka</h1>
+        <h2 style="color:white;">CINEMATOGRAPHY</h2>
+        <p>Turning Your Special Moments<br>Into Timeless Memories ♡</p>
+        <a class="btn" href="#portfolio">Explore Our Work →</a>
     </div>
+</div>
 
-    <section id="about">
-        <h2>About Us</h2>
-        <p>We capture beautiful moments and turn them into unforgettable memories.</p>
-    </section>
-    <section id="portfolio">
-        <h2>MODEL PHOTOGRAPHY</h2>
-
-            <div class="portfolio">
-                <img src="./image/photo1.jpeg"
-        alt="Model photography">
-                <img src="./image/photo2.jpeg"
-        alt="Model photography"> 
-            </div>
-    </section>
-
-    <section id="contact">
-        <h2>Contact Us</h2>
-        <p>For bookings and enquiries</p>
-        <p>Instagram: Nainuka Cinematography</p>
-    </section>
-
-    <footer>
-        <p>© 2026 Nainuka Cinematography</p>
-        <p>Capturing Moments Forever</p>
-    </footer>
-    <section id="contact">
-        <h2>Contact Us</h2>
-
-        <p>Phone: 8367595451</p>
-
+<section id="about">
+    <h2>About Us</h2>
+    <div class="about">
         <p>
-        WhatsApp:
-        <a href="https://wa.me/918367595451">
-            Chat With Us
-        </a>
+        Welcome to Nainuka Cinematography!
+        We capture beautiful moments, emotions and
+        celebrations through our lens.
+        Every frame tells a story and every memory
+        deserves to be remembered forever.
         </p>
+    </div>
+</section>
 
-        <p>
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service">♡<br>Wedding Photography</div>
+        <div class="service">🎥<br>Cinematic Videography</div>
+        <div class="service">♡<br>Pre-Wedding Shoots</div>
+        <div class="service">✦<br>Birthday Events</div>
+        <div class="service">✧<br>Events & Functions</div>
+    </div>
+</section>
+
+<section id="portfolio">
+    <h2>Our Portfolio</h2>
+    <div class="gallery">
+        <img src="image/photo1.jpeg" alt="Photography">
+        <img src="image/photo2.jpeg" alt="Photography">
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Let's capture your next story together!</p>
+
+    <p>Phone: <a href="tel:8367595451">8367595451</a></p>
+
+    <p>
+        WhatsApp:
+        <a href="https://wa.me/918367595451">Chat With Us</a>
+    </p>
+
+    <p>
         Email:
         <a href="mailto:Simmasivakrishna33@gmail.com">
-            Send Email
-        </a>
-        </p>
+        Send Email</a>
+    </p>
 
-        <p>
+    <p>
         Instagram:
         <a href="https://instagram.com/nainuka_cinematography">
-            @nainuka_cinematography
-        </a>
-        </p>
+        @nainuka_cinematography</a>
+    </p>
+
+    <br>
+    <a class="btn" href="https://wa.me/918367595451">
+        Book Your Shoot
+    </a>
 </section>
+
+<footer>
+    © 2027 Nainuka Cinematography. All Rights Reserved.
+</footer>
+
 </body>
 </html>
