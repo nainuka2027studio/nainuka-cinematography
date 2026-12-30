@@ -137,6 +137,76 @@ footer {
     color: #e6bd66;
     border-top: 1px solid #b99343;
 }
+/* Cinematic animations */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero h1 {
+    animation: fadeIn 2s ease;
+}
+
+.hero p {
+    animation: fadeIn 2.5s ease;
+}
+
+.hero .btn {
+    animation: fadeIn 3s ease;
+}
+
+.logo {
+    transition: 0.4s ease;
+}
+
+.logo:hover {
+    color: white;
+    letter-spacing: 3px;
+}
+
+.btn {
+    transition: 0.4s ease;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-4px);
+    box-shadow: 0 0 20px #e6bd66;
+}
+
+.gallery img {
+    transition: 0.5s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 18px #e6bd66;
+}
+
+.service {
+    transition: 0.4s ease;
+}
+
+.service:hover {
+    background: #3a2917;
+    transform: translateY(-7px);
+}
+
+nav a {
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #e6bd66;
+    letter-spacing: 1px;
+}
 </style>
 </head>
 
