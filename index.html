@@ -12,287 +12,395 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    background: #100c08;
-    color: #fff;
+    background: #071b16;
+    color: #f5ead4;
     font-family: Georgia, serif;
 }
 
+/* HEADER */
+
 header {
-    background: #171008;
-    padding: 22px 6%;
+    background: #0b211a;
+    padding: 22px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    gap: 15px;
-    border-bottom: 1px solid #b99343;
-}
-
-.logo {
-    color: #e6bd66;
-    font-size: 30px;
-    font-style: italic;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 10px;
-}
-
-nav a:hover {
-    color: #e6bd66;
-}
-
-.btn {
-    display: inline-block;
-    background: #e6bd66;
-    color: #170f08;
-    padding: 13px 25px;
-    border-radius: 30px;
-    text-decoration: none;
-    font-weight: bold;
-}
-.hero {
-    width: 100%;
-    min-height: 500px;
-    padding: 0;
-    overflow: hidden;
-    background: #071c18;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.hero img {
-    width: 100%;
-    height: 500px;
-    object-fit: cover;
-    display: block;
-}
-
-.hero h1 {
-    color: #f3d18a;
-    font-size: clamp(42px, 7vw, 75px);
-    font-style: italic;
-}
-
-.hero p {
-    font-size: 20px;
-    margin: 20px 0 30px;
-}
-
-section {
-    padding: 55px 7%;
-    text-align: center;
-}
-
-h2 {
-    color: #e6bd66;
-    font-size: 32px;
-    font-style: italic;
-    margin-bottom: 25px;
-}
-
-.about {
-    line-height: 1.9;
-    max-width: 750px;
-    margin: auto;
-}
-
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-    gap: 15px;
-}
-
-.gallery img {
-    width: 100%;
-    height: 230px;
-    object-fit: cover;
-    border: 1px solid #b99343;
-    border-radius: 10px;
-}
-
-.services {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
     gap: 18px;
 }
 
-.service {
-    border: 1px solid #b99343;
-    padding: 25px 10px;
-    border-radius: 10px;
-    color: #f3d18a;
-}
-
-.contact {
-    background: #21170e;
-    line-height: 2.2;
-}
-
-.contact a {
-    color: #f3d18a;
-    text-decoration: none;
-}
-
-footer {
-    text-align: center;
-    padding: 22px;
-    color: #e6bd66;
-    border-top: 1px solid #b99343;
-}
-/* Cinematic animations */
-
-@keyframes fadeIn {
-    from {
-        opacity: 0;
-        transform: translateY(30px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-.hero h1 {
-    animation: fadeIn 2s ease;
-}
-
-.hero p {
-    animation: fadeIn 2.5s ease;
-}
-
-.hero .btn {
-    animation: fadeIn 3s ease;
-}
-
 .logo {
-    transition: 0.4s ease;
-}
-
-.logo:hover {
-    color: white;
+    color: #d9b66d;
+    font-size: 28px;
+    font-weight: bold;
     letter-spacing: 3px;
 }
 
-.btn {
-    transition: 0.4s ease;
-}
-
-.btn:hover {
-    background: white;
-    transform: translateY(-4px);
-    box-shadow: 0 0 20px #e6bd66;
-}
-
-.gallery img {
-    transition: 0.5s ease;
-}
-
-.gallery img:hover {
-    transform: scale(1.04);
-    box-shadow: 0 0 18px #e6bd66;
-}
-
-.service {
-    transition: 0.4s ease;
-}
-
-.service:hover {
-    background: #3a2917;
-    transform: translateY(-7px);
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
 }
 
 nav a {
-    transition: 0.3s ease;
+    color: #f5ead4;
+    text-decoration: none;
 }
 
 nav a:hover {
-    color: #e6bd66;
-    letter-spacing: 1px;
+    color: #d9b66d;
 }
+
+/* BANNER */
+
+.hero {
+    min-height: 550px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.hero img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 15, 10, 0.48);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 25px;
+}
+
+.hero h1 {
+    color: #e7c783;
+    font-size: clamp(35px, 6vw, 65px);
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    padding: 13px 28px;
+    background: #d9b66d;
+    color: #071b16;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* COMMON SECTIONS */
+
+section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.heading {
+    color: #d9b66d;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+/* ABOUT */
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.9;
+    color: #ddd1bd;
+}
+
+/* PHOTOGRAPHER */
+
+.photographer {
+    background: #0c251c;
+}
+
+.photographer img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid #d9b66d;
+    margin-bottom: 20px;
+}
+
+.photographer h3 {
+    color: #e7c783;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+/* SERVICES */
+
+.services {
+    background: #071b16;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.service-card {
+    padding: 40px 20px;
+    border: 1px solid #c9a45e;
+    border-radius: 8px;
+    background: #102c21;
+}
+
+.service-card h3 {
+    color: #e7c783;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    line-height: 1.7;
+    color: #ddd1bd;
+}
+
+/* GALLERY */
+
+.gallery {
+    background: #0c251c;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.gallery-container img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #c9a45e;
+}
+
+/* CONTACT */
+
+.contact {
+    background: #071b16;
+}
+
+.contact p {
+    margin: 18px;
+    line-height: 1.6;
+}
+
+.contact a {
+    color: #e7c783;
+    text-decoration: none;
+}
+
+/* FOOTER */
+
+footer {
+    background: #0b211a;
+    text-align: center;
+    padding: 25px;
+    color: #c9b995;
+}
+
+/* MOBILE */
+
+@media(max-width: 600px) {
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 420px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+
 </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
+
 <header>
-    <div class="logo">Nainuka ♡</div>
+
+    <div class="logo">
+        NAINUKA
+    </div>
 
     <nav>
         <a href="#home">Home</a>
-        <a href="#about">About Us</a>
-        <a href="#portfolio">Portfolio</a>
+        <a href="#about">About</a>
+        <a href="#photographer">Photographer</a>
         <a href="#services">Services</a>
-        <a href="#contact">Contact Us</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
     </nav>
-    <a class="btn" href="#contact">Book Now</a>
+
 </header>
-<div class="hero" id="home">
-    <img src="image/banner.jpeg" alt="Nainuka Cinematography">
-</div>
-<section id="about">
-    <h2>About Us</h2>
-    <div class="about">
+
+
+<!-- HOME BANNER -->
+
+<section class="hero" id="home">
+
+    <img src="banner.jpeg"
+    alt="Nainuka Cinematography Banner">
+
+    <div class="hero-content">
+
+        <h1>Nainuka Cinematography</h1>
+
         <p>
-        Welcome to Nainuka Cinematography!
-        We capture beautiful moments, emotions and
-        celebrations through our lens.
-        Every frame tells a story and every memory
-        deserves to be remembered forever.
+        Capturing Moments, Creating Memories
         </p>
+
+        <a href="#contact" class="btn">
+        Contact Us
+        </a>
+
     </div>
+
 </section>
 
-<section id="services">
-    <h2>Our Services</h2>
-    <div class="services">
-        <div class="service">♡<br>Candid photos</div>
-        <div class="service">🎥<br>Cinematic reels</div>
-    </div>
-</section>
 
-<section id="portfolio">
-    <h2>Our Portfolio</h2>
-    <div class="gallery">
-        <img src=".nainuka/nainuka/image/photo1.jpeg" alt="Nainuka cinematography">
-        <img src=".nainuka/nainuka/image/photo2.jpeg" alt="Nainuka cinematography">
-    </div>
-</section>
-<section id="contact" class="contact">
-    <h2>Contact Us</h2>
-    <p>Let's capture your next story together!</p>
+<!-- ABOUT -->
 
-    <p>Phone: <a href="tel:8367595451">8367595451</a></p>
+<section class="about" id="about">
+
+    <h2 class="heading">About Us</h2>
 
     <p>
-        WhatsApp:
-        <a href="https://wa.me/918367595451">Chat With Us</a>
+    Welcome to Nainuka Cinematography.
+
+    We capture beautiful moments and transform
+    them into unforgettable memories.
+
+    Every frame tells a story and every picture
+    keeps your memories alive.
+    </p>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+    <h2 class="heading">Our Services</h2>
+
+    <div class="service-container">
+
+        <div class="service-card">
+
+            <h3>Cinematic Reels</h3>
+
+            <p>
+            Creative cinematic reels
+            for your special moments.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <h3>Candid Photos</h3>
+
+            <p>
+            Beautiful natural moments
+            captured forever.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h2 class="heading">Contact Us</h2>
+
+    <p>
+    Phone: 8367595451
     </p>
 
     <p>
-        Email:
-        <a href="mailto:Simmasivakrishna33@gmail.com">
-        Send Email</a>
+    Email:
+    <a href="mailto:Simmasivakrishna33@gmail.com">
+    Simmasivakrishna33@gmail.com
+    </a>
     </p>
 
     <p>
-        Instagram:
-        <a href="https://instagram.com/nainuka_cinematography">
-        @nainuka_cinematography</a>
+    Instagram:
+    <a href="https://www.instagram.com/nainuka_cinematography/"
+    target="_blank">
+    @nainuka_cinematography
+    </a>
     </p>
 
     <br>
-    <a class="btn" href="https://wa.me/918367595451">
-        Book Your Shoot
+
+    <a class="btn"
+    href="https://wa.me/918367595451"
+    target="_blank">
+
+    WhatsApp Us
+
     </a>
+
 </section>
 
+
+<!-- FOOTER -->
+
 <footer>
-    © Nainuka Cinematography. All Rights Reserved.
+
+    © Nainuka Cinematography.
+    All Rights Reserved.
+
 </footer>
 
 </body>
