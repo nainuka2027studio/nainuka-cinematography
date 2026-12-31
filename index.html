@@ -54,15 +54,22 @@ nav a:hover {
     text-decoration: none;
     font-weight: bold;
 }
-
 .hero {
-    min-height: 490px;
-    padding: 90px 7%;
-    background:
-    linear-gradient(90deg, rgba(0,0,0,.85), rgba(0,0,0,.2)),
-    url("image/photo1.jpeg") center/cover;
+    width: 100%;
+    min-height: 500px;
+    padding: 0;
+    overflow: hidden;
+    background: #071c18;
     display: flex;
     align-items: center;
+    justify-content: center;
+}
+
+.hero img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
 }
 
 .hero h1 {
@@ -222,19 +229,11 @@ nav a:hover {
         <a href="#services">Services</a>
         <a href="#contact">Contact Us</a>
     </nav>
-
     <a class="btn" href="#contact">Book Now</a>
 </header>
-
 <div class="hero" id="home">
-    <div>
-        <h1>Nainuka</h1>
-        <h2 style="color:white;">CINEMATOGRAPHY</h2>
-        <p>Turning Your Special Moments<br>Into Timeless Memories ♡</p>
-        <a class="btn" href="#portfolio">Explore Our Work →</a>
-    </div>
+    <img src="image/banner.jpeg" alt="Nainuka Cinematography">
 </div>
-
 <section id="about">
     <h2>About Us</h2>
     <div class="about">
@@ -263,7 +262,6 @@ nav a:hover {
         <img src=".nainuka/nainuka/image/photo2.jpeg" alt="Nainuka cinematography">
     </div>
 </section>
-
 <section id="contact" class="contact">
     <h2>Contact Us</h2>
     <p>Let's capture your next story together!</p>
@@ -294,7 +292,7 @@ nav a:hover {
 </section>
 
 <footer>
-    © 2027 Nainuka Cinematography. All Rights Reserved.
+    © Nainuka Cinematography. All Rights Reserved.
 </footer>
 
 </body>
